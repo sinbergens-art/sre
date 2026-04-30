@@ -1,0 +1,29 @@
+# secrets / env
+.env
+.env.local
+*.tfvars.local
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/.terraform.lock.hcl
+terraform/tfplan
+*.bak
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# logs
+*.log
+
+# screenshots (optional - егер скриншотты репода қаласаңыз — алып тастаңыз)
+# reports/screenshots/
